@@ -1,5 +1,5 @@
 
-# jdk-17.0.1.0.1+12
+# 17.0.1.0.1+12
  ```
 openjdkversion"17.0.1"2021-10-19
 OpenJDKRuntimeEnvironment(AlibabaDragonwell)-17.0.1.0.1+12(build17.0.1+12)
