@@ -9,7 +9,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-17.0.2.0.2+8-GA (build 17.0.2+8, m
 |            Summary             |                            Issue                             |
 |--------------------------------|--------------------------------------------------------------|
 |[Misc] update version.txt       |[Issue #21](https://github.com/alibaba/dragonwell17/issues/21)|
-
 dragonwell_patches :  1
 upstream_patches :  328
 malformed_patches :  0
