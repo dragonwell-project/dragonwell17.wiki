@@ -2,8 +2,8 @@
 # 17.0.2.0.2+8
  ```
 openjdk version "17.0.2" 2022-01-18
-OpenJDK Runtime Environment (Alibaba Dragonwell)-17.0.2.0.2+8 (build 17.0.2+8)
-OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-17.0.2.0.2+8 (build 17.0.2+8, mixed mode, sharing)
+OpenJDK Runtime Environment (Alibaba Dragonwell)-17.0.2.0.2+8-GA (build 17.0.2+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-17.0.2.0.2+8-GA (build 17.0.2+8, mixed mode, sharing)
  ```
 # Release Notes
 |            Summary             |                            Issue                             |
