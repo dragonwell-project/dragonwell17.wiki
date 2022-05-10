@@ -6,10 +6,11 @@ OpenJDK Runtime Environment (Alibaba Dragonwell)-17.0.3.0.3+7-GA (build 17.0.3+7
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-17.0.3.0.3+7-GA (build 17.0.3+7, mixed mode, sharing)
  ```
 # Release Notes
-|Summary|Issue|
-|-------|-----|
-dragonwell_patches :  0
-upstream_patches :  0
+|         Summary         |                            Issue                             |
+|-------------------------|--------------------------------------------------------------|
+|[Misc] update version.txt|[Issue #21](https://github.com/alibaba/dragonwell17/issues/21)|
+dragonwell_patches :  1
+upstream_patches :  188
 malformed_patches :  0
 internal_patches :  0
 
