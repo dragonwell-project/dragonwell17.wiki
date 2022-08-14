@@ -1,4 +1,12 @@
 
+# 17.0.4.0.4+8-GA-Standard
+
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_Standard_jdk-17.0.4.0.4+8_aarch64_linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.4.0.4%2B8/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell17/download/17.0.4.0.4+8-GA/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_aarch64_linux.tar.gz) |
+| Alibaba_Dragonwell_Standard_jdk-17.0.4.0.4+8_x64_alpine-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.4.0.4%2B8/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_x64_alpine-linux.tar.gz) | [download](https://github.com/alibaba/dragonwell17/releases/download/17.0.4.0.4+8-GA/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_x64_alpine-linux.tar.gz) |
+| Alibaba_Dragonwell_Standard_jdk-17.0.4.0.4+8_x64-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.4.0.4%2B8/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell17/releases/download/17.0.4.0.4+8-GA/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_Standard_jdk-17.0.4.0.4+8_x64_windows.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.4.0.4%2B8/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_x64_windows.zip) | [download](https://github.com/alibaba/dragonwell17/releases/download/17.0.4.0.4+8-GA/Alibaba_Dragonwell_Standard_17.0.4.0.4%2B8_x64_windows.zip) |
 # 17.0.3.0.3+7
 
 | File name | China mainland | United States |
