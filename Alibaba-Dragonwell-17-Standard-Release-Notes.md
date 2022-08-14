@@ -1,4 +1,19 @@
 
+# 17.0.4.0.4+8
+ ```
+openjdk version "17.0.4" 2022-07-19
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-17.0.4.0.4+8-GA (build 17.0.4+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-17.0.4.0.4+8-GA (build 17.0.4+8, mixed mode, sharing)
+ ```
+# Release Notes
+|                    Summary                     |                            Issue                             |
+|------------------------------------------------|--------------------------------------------------------------|
+|[Misc] Update DRAGONWELL_VERSION to 17.0.4.0.4+8|[Issue #26](https://github.com/alibaba/dragonwell17/issues/26)|
+dragonwell_patches :  1
+upstream_patches :  247
+malformed_patches :  0
+internal_patches :  0
+
 # 17.0.3.0.3+7
  ```
 openjdk version "17.0.3" 2022-04-19
