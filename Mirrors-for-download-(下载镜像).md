@@ -1,5 +1,5 @@
 
-# 17.0.4.0.4+8-GA-Standard
+# 17.0.4.0.4+8-GA-Standard-Edition
 
 | File name | China mainland | United States |
 |---|---|---|
