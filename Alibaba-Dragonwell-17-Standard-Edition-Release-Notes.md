@@ -1,3 +1,17 @@
+# 17.0.5.0.5+8
+```
+openjdk version "17.0.5" 2022-10-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-17.0.5.0.5+8-GA (build 17.0.5+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-17.0.5.0.5+8-GA (build 17.0.5+8, mixed mode, sharing)
+```
+
+# Commit logs
+|       summary       |                              cr                              |
+|---------------------|--------------------------------------------------------------|
+|[Misc] Update version|[Issue#26]( https://github.com/alibaba/dragonwell17/issues/26)|
+
+
+
 
 # 17.0.4.0.4+8
  ```
