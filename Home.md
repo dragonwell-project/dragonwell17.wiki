@@ -4,7 +4,7 @@ Welcome to the Alibaba Dragonwell17 wiki!
 
 Alibaba Dragonwell17 Documentation:
 - [Alibaba Dragonwell17 User Guide](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-User-Guide)
-- [Alibaba Dragonwell17 Release Notes](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-Release-Notes)
+- [Alibaba Dragonwell17 Release Notes](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-Standard-Edition-Release-Notes)
 - [Alibaba Dragonwell17 FAQ](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-11-FAQ)
 
 Developer Guide
