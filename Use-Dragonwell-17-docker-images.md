@@ -1,9 +1,9 @@
 # Naming convention of Dragonwell images
-Below are Docker images published on Aliyun.You can obtained images after 17.0.4.0.4 by yourself according to the rules.
+Below are Docker images published on Aliyun and DockerHub.You can obtained images after 17.0.4.0.4 by yourself according to the rules.
 ```
 ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 ```
-- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell
+- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell or registry.hub.docker.com/alibabadragonwell/dragonwell
 - DRAGONWELL_VERSION: such as 17.0.4.0.4.8, you can also write the latest version number 17 which will point to the latest version.
 - EDITION: standard
 - OPT: ga\d+
@@ -17,6 +17,9 @@ ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 | 17 |ubuntu | amd64,arm64 | standard |
 | 17 |anolis | amd64,arm64 | standard |
 | 17 |alpine | amd64,arm64 | standard |
+
+# List of Dragonwell images
+https://hub.docker.com/r/alibabadragonwell/dragonwell/tags
 
 # List of Dragonwell images before 17.0.4.0.4
 Below are Docker images published on Aliyun.
