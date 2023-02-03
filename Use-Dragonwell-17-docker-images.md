@@ -22,7 +22,7 @@ ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 https://hub.docker.com/r/alibabadragonwell/dragonwell/tags
 
 # List of Dragonwell images before 17.0.4.0.4
-Below are Docker images published on Aliyun.
+Below are Docker images published on Aliyun and DockerHub.
 You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell17/issues) to ask for an image of your OS/arch.\
 The images listed below are images before 17.0.4.0.4, which will be obtained by yourself in the future according to the rules.
 
