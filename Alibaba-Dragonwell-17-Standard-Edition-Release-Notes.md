@@ -1,3 +1,18 @@
+# 17.0.7.0.7+7
+```
+openjdk version "17.0.8" 2023-07-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-17.0.7.0.7+7-GA (build 17.0.8+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-17.0.7.0.7+7-GA (build 17.0.8+7, mixed mode, sharing)
+```
+
+# Commit logs
+|                                            summary                                             |                                   cr                                    |
+|------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
+|[Misc] Update version                                                                           |[Issue#26]( https://github.com/dragonwell-project/dragonwell17/issues/26)|
+|[Misc] Update dragonwell links to new org                                                       |[Issue#56]( https://github.com/dragonwell-project/dragonwell17/issues/56)|
+|[Misc] fix TestPolicy.java and BuildEEBasicConstraints.java fail because of certificates expired|[Issue#37]( https://github.com/alibaba/dragonwell17/issues/37)           |
+|[Misc] fix SpecTest.java intermittently timeout                                                 |[Issue#35]( https://github.com/alibaba/dragonwell17/issues/35)           |
+
 # 17.0.6.0.6+9
 ```
 openjdk version "17.0.6" 2023-01-17
