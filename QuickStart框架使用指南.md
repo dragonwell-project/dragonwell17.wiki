@@ -61,9 +61,60 @@
 
 #### 额外配置
 **EagerAppCDS支持自定义Classloader。**
+
 EagerAppCDS本身配置了一些常用的ClassLoader，但是如果用户自定义ClassLoader，则需要通过配置告诉JVM如何唯一来标识这个ClassLoader，你可以基于JVM自带的ClassLoader进行修改，修改以后通过参数:
 `-Dcom.alibaba.util.xmlconfig=/path/to/classloader-config.xml`。配置文件会基于最新的配置文件进行增量的修改。
 原有的配置文件：[https://github.com/dragonwell-project/serverless-adapter/blob/main/src/main/resources/classloader-config.xml](https://github.com/dragonwell-project/serverless-adapter/blob/main/src/main/resources/classloader-config.xml)
+
+**EagerAppCDS静态增量检查功能**
+
+VM参数额外增加：-XX:+EagerAppCDSStaticClassDiffCheck, 表示开启增量CDS，用法参考如下：
+```
+java -cp ${JAVA_HOME}/lib/serverless/serverless-adapter.jar com.alibaba.jvm.cds.diff.DiffClasses  --cache-dir ${cache_dir} --lib-dir-file ${lib dir file}
+```
+参数含义解释如下：
+|  | 示例/额外说明 |
+| --- | --- |
+| --cache-dir ${cache_dir} | 是cache文件的目录，默认在${HOME}/alibaba.quickstart.sharedcache |
+| --lib-dir-file ${lib dir file} | ${lib dir file}指的是应用中所有的jar或者class文件所在的目录或者jar，如下示例：<br/>jar,/home/admin/release/run/target/boot <br/>class,/home/admin/other/classes <br/>jar,/home/admin/run/app-1.0.jar <br/> 第一列是jar或者class表示后面的目录下的jar还是class文件，第二列是对应的目录或者jar文件 |
+
+获取失效的类的数量说明如下：
+
+Diff成功以后，会在cache的目录下生成名称为:cds_diff_classes文件，它的格式如下：
+```
+#Don't modify the file.The first 4 rows are version,total class number,invalid class number,invalid not found class number
+1.0.0
+11885
+3
+0
+#CLASS_NOT_FOUND
+org/apache/logging/log4j/util/internal/DefaultObjectInputFilter
+#CRC32_DIFF
+org/springframework/samples/petclinic/PetClinicApplication
+org/springframework/samples/petclinic/PetClinicApplication$InspectController
+```
+第一行是注释
+
+第二行是文件格式的版本号，目前是1.0.0
+
+第三行是CDS中总的类的数量，即上面的879(实际数值会比较这个小，因为在后续阶段会有少量的类由于原因会处理失败，但是并不没有统计在内）
+
+第四行是失效的类的数量3
+
+第五行是Not found但是在比较时发现类存在的情况
+
+接下来如果遇到#开头的，会说明是什么原因导致的失效，目前失效的原因有如下几种:
+
+| 名称 | 说明 |
+| --- | --- |
+| CLASS_NOT_FOUND | 某个Class在Trace时存在，但是在当前Diff时找不到 |
+| NO_FILE_MATCH | 同一个类在多个jar中都存在了，但是根据文件名没有找到匹配的jar包。例如某个类A.class，在Trace时，A.class是由a.jar中定义，但是在diff时，发现A.class在b.jar和c.jar中找到定义，但是没有a.jar，就会报这个错 |
+| CRC32_DIFF | 某个class在Trace时的CRC32与当前不一致，说明发生了变化 |
+| SUPER_CHANGED | 当前的Class的父类或者父类的父类发生了变化，导致当前Class失效 |
+| INTERFACE_CHANGED | 当前的Class的接口类或者接口的接口类发生变化，导致当前Class失效 |
+| DUPLICATE_CLASS | 某个Class在diff时找到多个类 |
+| NOT_REAL_NOT_FOUND | Trace时not found的类，但是在diff的时候，发现找到了这个类 |
+
 ### 补充说明
 #### 工具补充
 
