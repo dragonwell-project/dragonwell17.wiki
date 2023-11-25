@@ -1,3 +1,20 @@
+# 17.0.9.0.10+9
+```
+openjdk version "17.0.9" 2023-10-17
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-17.0.9.0.10+9-GA (build 17.0.9+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-17.0.9.0.10+9-GA (build 17.0.9+9, mixed mode, sharing)
+```
+# 特性
+## JIT
+1. 提升inline的表现，取消根据绝对调用次数进行inline的判断逻辑
+# 提交记录
+|                                    summary                                    |                                    cr                                     |
+|-------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                          |[Issue#26]( https://github.com/dragonwell-project/dragonwell17/issues/26)  |
+|[Misc] Update version to 17.0.8.0.9+7-GA                                       |[Issue#167]( https://github.com/dragonwell-project/dragonwell17/issues/167)|
+|[Backport] 8272873: C2: Inlining should not depend on absolute call site counts|[Issue#109]( https://github.com/dragonwell-project/dragonwell17/issues/109)|
+
+
 # 17.0.8.0.8+7
 ```
 openjdk version "17.0.8" 2023-07-18
