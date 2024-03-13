@@ -1,3 +1,18 @@
+# 17.0.10.0.11+7
+```
+openjdk version "17.0.10" 2024-01-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-17.0.10.0.11+7-GA (build 17.0.10+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-17.0.10.0.11+7-GA (build 17.0.10+7, mixed mode, sharing)
+
+```
+# Commit logs
+|                                        summary                                         |                                    cr                                     |
+|----------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                   |[Issue#26]( https://github.com/Accelerator1996/dragonwell17/issues/26)     |
+|Merge pull request #195 from dragonwell-project/dragonwell_standard-17.0.10.0.11+7      |[CR#195](https://github.com/dragonwell-project/dragonwell17/pull/195)      |
+|[Backport] 8273612: Fix for JDK-8272873 causes timeout in running some tests with -Xcomp|[Issue#172]( https://github.com/dragonwell-project/dragonwell17/issues/172)|
+
+
 # 17.0.9.0.10+9
 ```
 openjdk version "17.0.9" 2023-10-17
