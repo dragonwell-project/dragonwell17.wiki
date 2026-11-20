@@ -1,3 +1,19 @@
+# 17.1.21.1.22+2
+```
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-17.0.21.1.22+2-GA (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-17.0.21.1.22+2-GA (build 17.0.21.1+2, mixed mode, sharing)
+
+```
+## Feature
+### Fix CVE-2026-114938
+- Alibaba Dragonwell has released a security update for the high-severity OpenJDK vulnerability CVE-2026-114938 ("Java4Shell") in Dragonwell 17.0.21.1.22+2, 21.0.13.1.14+2, and 25.0.5.1.6+2. The flaw is an integer underflow in the HotSpot AVX-512 VBMI Base64 decode intrinsic that can cause an out-of-bounds heap write, potentially enabling denial of service or unauthenticated remote code execution on x86-64 systems with AVX-512 VBMI; Dragonwell 8 and 11 are unaffected. Users should upgrade immediately; those unable to do so can temporarily add `-XX:-UseBASE64Intrinsics` to disable the affected path and remove it after upgrading.
+## Commit logs
+|       summary       |                                  cr                                  |
+|---------------------|----------------------------------------------------------------------|
+|[Misc] Update version|[Issue#26]( https://github.com/Accelerator1996/dragonwell17/issues/26)|
+
+
 # 17.0.20.0.21+8
 ```
 openjdk version "17.0.20" 2026-07-21
